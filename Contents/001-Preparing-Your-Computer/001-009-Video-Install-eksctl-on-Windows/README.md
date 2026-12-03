@@ -1,0 +1,1 @@
+# [Install eksctl on Windows](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/install-eksctl-on-windows)

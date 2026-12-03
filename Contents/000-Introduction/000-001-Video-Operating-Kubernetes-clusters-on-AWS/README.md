@@ -1,0 +1,1 @@
+# [Operating Kubernetes clusters on AWS](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/operating-kubernetes-clusters-on-aws)

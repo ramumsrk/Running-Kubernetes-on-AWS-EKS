@@ -1,0 +1,13 @@
+#### Command
+```bash
+cat /etc/yum.repos.d/kubernetes.repo
+```
+#### Command output
+```bash
+[kubernetes]
+name=Kubernetes
+baseurl=https://pkgs.k8s.io/core:/stable:/v1.37/rpm/
+enabled=1
+gpgcheck=1
+gpgkey=https://pkgs.k8s.io/core:/stable:/v1.37/rpm/repodata/repomd.xml.key
+```

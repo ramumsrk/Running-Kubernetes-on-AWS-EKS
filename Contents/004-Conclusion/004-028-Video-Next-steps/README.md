@@ -1,0 +1,1 @@
+# [Next steps](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/next-steps)

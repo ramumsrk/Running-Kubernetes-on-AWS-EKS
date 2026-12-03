@@ -1,0 +1,10 @@
+# 1. Preparing Your Computer
+1. [Install AWS CLI on Windows](./001-003-Video-Install-AWS-CLI-on-Windows/)
+2. [Install AWS CLI on Linux](./001-004-Video-Install-AWS-CLI-on-Linux/)
+3. [Install AWS CLI on macOS](./001-005-Video-Install-AWS-CLI-on-macOS/)
+4. [Install kubectl on Windows](./001-006-Video-Install-kubectl-on-Windows/)
+5. [Install kubectl on Linux](./001-007-Video-Install-kubectl-on-Linux/)
+6. [Install kubectl on macOS](./001-008-Video-Install-kubectl-on-macOS/)
+7. [Install eksctl on Windows](./001-009-Video-Install-eksctl-on-Windows/)
+8. [Install eksctl on Linux](./001-010-Video-Install-eksctl-on-Linux/)
+9. [Install eksctl on macOS](./001-011-Video-Install-eksctl-on-macOS/)

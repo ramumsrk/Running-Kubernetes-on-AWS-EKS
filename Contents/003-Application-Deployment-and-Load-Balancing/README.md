@@ -1,0 +1,10 @@
+# 3. Application Deployment and Load Balancing
+1. [Deploy an application to your EKS cluster](./003-018-Video-Deploy-an-application-to-your-EKS-cluster/)
+2. [Make your subnets discoverable](./003-019-Video-Make-your-subnets-discoverable/)
+3. [Create a service account for the Load Balancer Controller](./003-020-Video-Create-a-service-account-for-the-Load-Balancer-Controller/)
+4. [Troubleshoot service account issues](./003-021-Video-Troubleshoot-service-account-issues/)
+5. [Install the AWS Load Balancer Controller](./003-022-Video-Install-the-AWS-Load-Balancer-Controller/)
+6. [Create an Ingress for your application](./003-023-Video-Create-an-Ingress-for-your-application/)
+7. [Challenge: Spin up a new application](./003-024-Video-Challenge-Spin-up-a-new-application/)
+8. [Solution: Spin up a new application](./003-025-Video-Solution-Spin-up-a-new-application/)
+9. [Chapter Quiz](./003-026-Reading-Chapter-Quiz/)

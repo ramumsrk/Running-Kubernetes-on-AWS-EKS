@@ -1,0 +1,1 @@
+# [Create an Ingress for your application](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/create-an-ingress-for-your-application)

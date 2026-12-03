@@ -1,0 +1,1 @@
+# [Set up your user credentials on your computer](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/set-up-your-user-credentials-on-your-computer)

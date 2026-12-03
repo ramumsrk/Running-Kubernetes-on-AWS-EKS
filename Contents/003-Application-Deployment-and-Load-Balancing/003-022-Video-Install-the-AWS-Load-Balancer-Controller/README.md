@@ -1,0 +1,1 @@
+# [Install the AWS Load Balancer Controller](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/install-the-aws-load-balancer-controller)

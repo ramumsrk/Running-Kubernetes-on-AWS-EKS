@@ -1,0 +1,1 @@
+# [Clean up your cluster and associated resources](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/clean-up-your-cluster-and-associated-resources)

@@ -1,0 +1,1 @@
+# [Troubleshoot service account issues](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/troubleshoot-service-account-issues)

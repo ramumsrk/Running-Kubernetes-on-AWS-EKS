@@ -1,0 +1,1 @@
+# [Explore the existing resources in your EKS cluster](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/explore-the-existing-resources-in-your-eks-cluster)

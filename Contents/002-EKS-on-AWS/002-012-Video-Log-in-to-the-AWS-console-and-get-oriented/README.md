@@ -1,0 +1,1 @@
+# [Log in to the AWS console and get oriented](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/log-in-to-the-aws-console-and-get-oriented)

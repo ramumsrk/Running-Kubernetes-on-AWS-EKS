@@ -1,0 +1,1 @@
+# [What you should know](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/what-you-should-know)

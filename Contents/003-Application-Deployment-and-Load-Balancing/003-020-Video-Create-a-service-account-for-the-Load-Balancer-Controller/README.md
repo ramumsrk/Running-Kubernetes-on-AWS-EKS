@@ -1,0 +1,1 @@
+# [Create a service account for the Load Balancer Controller](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/create-a-service-account-for-the-load-balancer-controller)

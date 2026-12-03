@@ -1,0 +1,1 @@
+# [Solution: Spin up a new application](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/solution-spin-up-a-new-application)

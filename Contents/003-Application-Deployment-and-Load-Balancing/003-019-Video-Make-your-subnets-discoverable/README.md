@@ -1,0 +1,1 @@
+# [Make your subnets discoverable](https://www.linkedin.com/learning/running-kubernetes-on-aws-eks-22163437/make-your-subnets-discoverable?autoSkip=true)
